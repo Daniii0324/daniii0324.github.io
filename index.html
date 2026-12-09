@@ -1,184 +1,586 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Personal portfolio of a Computer Engineering student specializing in Systems and Network Administration.">
+          content="Professional portfolio of Daniel John Robles, a Computer Engineering student specializing in Systems and Network Administration.">
 
-    <title>Your Name | Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
+    <meta name="author" content="Daniel John Robles">
+
+    <meta name="theme-color" content="#0b1120">
+
+    <title>Daniel John Robles | Professional Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+    <style>
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+            width: 100%;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-image {
+            flex-shrink: 0;
+        }
+
+        .profile-picture {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid var(--accent);
+            padding: 6px;
+            box-shadow: 0 0 35px rgba(94, 234, 212, 0.15);
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 25px;
+            }
+
+            .profile-picture {
+                width: 180px;
+                height: 180px;
+            }
+
+            .hero-text .buttons {
+                justify-content: center;
+            }
+
+            .hero-text p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+    </style>
+
 </head>
+
 <body>
 
+    <!-- NAVIGATION -->
+
     <header>
-        <nav class="container">
-            <a class="logo" href="#home">YN.</a>
+        <nav class="container" aria-label="Main navigation">
+
+            <a class="logo" href="#home">Dan</a>
 
             <div class="nav-links">
+                <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
             </div>
+
         </nav>
     </header>
 
+
     <main class="container">
 
+        <!-- HOME SECTION -->
+
         <section id="home" class="hero">
-            <p class="accent">HELLO, I'M</p>
 
-            <h1>Your Full Name<span>.</span></h1>
+            <div class="hero-content">
 
-            <h2>Computer Engineering Student</h2>
+                <div class="hero-text">
 
-            <p>
-                Specializing in Systems and Network
-                Administration with interests in cybersecurity,
-                networking, embedded systems, and software
-                development.
-            </p>
+                    <p class="accent">HELLO, I'M</p>
 
-            <div class="buttons">
-                <a class="btn" href="#projects">
-                    View My Projects
-                </a>
+                    <h1>Daniel John Robles<span>.</span></h1>
 
-                <a class="btn secondary" href="#contact">
-                    Contact Me
-                </a>
+                    <h2>Computer Engineering Student</h2>
+
+                    <p>
+                        Specializing in Systems and Network
+                        Administration with interests in cybersecurity,
+                        networking, embedded systems, and software
+                        development.
+                    </p>
+
+                    <div class="buttons">
+
+                        <a class="btn" href="#projects">
+                            View My Projects
+                        </a>
+
+                        <a class="btn secondary"
+                           href="resume.pdf"
+                           download>
+                            Download Résumé
+                        </a>
+
+                        <a class="btn secondary" href="#contact">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+
+                    <img
+                        src="profile.jpg"
+                        alt="Portrait of Daniel John Robles"
+                        class="profile-picture"
+                        width="280"
+                        height="280"
+                    >
+
+                </div>
+
             </div>
+
         </section>
 
+
+        <!-- ABOUT SECTION -->
+
         <section id="about">
+
             <p class="accent">01 / ABOUT</p>
+
             <h2>About Me</h2>
 
             <p>
-                I am a Computer Engineering student interested
-                in developing practical technology solutions.
-                I enjoy working with computer networks,
-                cybersecurity, Linux systems, and software
-                development.
+                I am a Computer Engineering student specializing
+                in Systems and Network Administration, with an
+                interest in developing practical and reliable
+                technology solutions.
             </p>
 
             <p>
-                My goal is to continuously improve my technical
-                knowledge and contribute to meaningful
-                engineering projects.
+                I enjoy working with computer networks,
+                cybersecurity, Linux systems, embedded systems,
+                and software development. Through academic and
+                personal projects, I continuously improve my
+                technical and problem-solving skills.
             </p>
+
+            <p>
+                My goal is to contribute to meaningful engineering
+                projects while pursuing professional growth in
+                information technology, cybersecurity, and
+                computer engineering.
+            </p>
+
         </section>
 
+
+        <!-- TECHNICAL SKILLS SECTION -->
+
         <section id="skills">
+
             <p class="accent">02 / SKILLS</p>
+
             <h2>Technical Skills</h2>
 
             <div class="grid">
+
                 <article class="card">
-                    <h3>Networking & Security</h3>
-                    <p>TCP/IP, DNS, DHCP, Network Security</p>
+
+                    <h3>Networking &amp; Security</h3>
+
+                    <p>
+                        TCP/IP, DNS, DHCP, Network Security,
+                        Wireless Networking, and Network
+                        Troubleshooting
+                    </p>
+
                 </article>
 
                 <article class="card">
+
                     <h3>Programming</h3>
-                    <p>Python, HTML, CSS, JavaScript</p>
+
+                    <p>
+                        Python, HTML, CSS, JavaScript,
+                        and 8086 Assembly Language
+                    </p>
+
                 </article>
 
                 <article class="card">
-                    <h3>Systems & Tools</h3>
-                    <p>Linux, Git, VirtualBox, Raspberry Pi</p>
+
+                    <h3>Systems &amp; Administration</h3>
+
+                    <p>
+                        Linux, Windows, VirtualBox,
+                        System Configuration, and Git
+                    </p>
+
                 </article>
+
+                <article class="card">
+
+                    <h3>Embedded Systems &amp; IoT</h3>
+
+                    <p>
+                        Raspberry Pi, ESP32, MQTT,
+                        Node-RED, and Edge Computing
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        HTML, CSS, JavaScript, Django,
+                        GitHub Pages, and Responsive Design
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Development Tools</h3>
+
+                    <p>
+                        Visual Studio Code, GitHub,
+                        PuTTY, SQLite, and Mosquitto
+                    </p>
+
+                </article>
+
             </div>
+
         </section>
 
+
+        <!-- PROJECTS SECTION -->
+
         <section id="projects">
+
             <p class="accent">03 / PROJECTS</p>
+
             <h2>Featured Projects</h2>
+
+            <p>
+                A collection of academic and personal projects
+                demonstrating my technical knowledge, engineering
+                skills, and problem-solving abilities.
+            </p>
+
+            <div class="grid">
+
+                <!-- PROJECT 1 -->
+
+                <article class="card">
+
+                    <span class="tag">
+                        CAPSTONE · IN DEVELOPMENT
+                    </span>
+
+                    <h3>School Safety Audio Alert System</h3>
+
+                    <p>
+                        An edge sound classification system
+                        designed to assist school personnel
+                        in monitoring selected safety-related
+                        sounds through a local dashboard.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        Raspberry Pi, Python, YAMNet, MQTT,
+                        Node-RED, and SQLite.
+                    </p>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+
+                <article class="card">
+
+                    <span class="tag">NETWORK SECURITY</span>
+
+                    <h3>ESP32 Wi-Fi Captive Portal</h3>
+
+                    <p>
+                        An educational network security project
+                        demonstrating captive portal behavior,
+                        wireless communication, and security
+                        awareness in a controlled environment.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        ESP32, Wi-Fi, DNS, HTTP, and HTML.
+                    </p>
+
+                </article>
+
+
+                <!-- PROJECT 3 -->
+
+                <article class="card">
+
+                    <span class="tag">
+                        DIGITAL SIGNAL PROCESSING
+                    </span>
+
+                    <h3>Digital Voice Processor</h3>
+
+                    <p>
+                        An interactive voice processing
+                        application featuring audio effects,
+                        voice modification, and a user-friendly
+                        interface.
+                    </p>
+
+                    <p>
+                        <strong>Focus:</strong>
+                        Audio Processing, Digital Signal
+                        Processing, and Interface Development.
+                    </p>
+
+                </article>
+
+
+                <!-- PROJECT 4 -->
+
+                <article class="card">
+
+                    <span class="tag">
+                        LOW-LEVEL PROGRAMMING
+                    </span>
+
+                    <h3>8086 Assembly Mini-Games</h3>
+
+                    <p>
+                        Classic Pong and Snake games developed
+                        using assembly language, demonstrating
+                        collision detection, keyboard input,
+                        scoring, and memory management.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        8086 Assembly Language, BIOS,
+                        and DOS Interrupts.
+                    </p>
+
+                </article>
+
+
+                <!-- PROJECT 5 -->
+
+                <article class="card">
+
+                    <span class="tag">WEB DEVELOPMENT</span>
+
+                    <h3>Student Marketplace System</h3>
+
+                    <p>
+                        A web-based marketplace project
+                        featuring product listings, shopping
+                        cart functionality, and order
+                        management.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        Python, Django, HTML, CSS,
+                        and Database Management.
+                    </p>
+
+                </article>
+
+
+                <!-- PROJECT 6 -->
+
+                <article class="card">
+
+                    <span class="tag">PERSONAL PROJECT</span>
+
+                    <h3>Professional Portfolio Website</h3>
+
+                    <p>
+                        A responsive personal website designed
+                        to showcase my educational background,
+                        technical skills, projects, and
+                        professional accomplishments.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        HTML, CSS, JavaScript, Git,
+                        and GitHub Pages.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION SECTION -->
+
+        <section id="education">
+
+            <p class="accent">04 / EDUCATION</p>
+
+            <h2>Educational Background</h2>
+
+            <article class="card">
+
+                <span class="tag">UNDERGRADUATE</span>
+
+                <h3>Bachelor of Science in Computer Engineering</h3>
+
+                <p>
+                    Specialization in Systems and
+                    Network Administration
+                </p>
+
+                <p>Pangasinan State University - Urdaneta Campus</p>
+
+                <p>2023 - Present</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- PROFESSIONAL DEVELOPMENT SECTION -->
+
+        <section id="development">
+
+            <p class="accent">05 / PROFESSIONAL DEVELOPMENT</p>
+
+            <h2>Continuous Learning</h2>
+
+            <p>
+                Continuously developing my knowledge and
+                practical skills in engineering, information
+                technology, and cybersecurity.
+            </p>
 
             <div class="grid">
 
                 <article class="card">
-                    <span class="tag">CAPSTONE · IN DEVELOPMENT</span>
-                    <h3>School Safety Audio Alert System</h3>
+
+                    <h3>Cybersecurity</h3>
+
                     <p>
-                        An edge sound classification prototype
-                        using Raspberry Pi, YAMNet, MQTT,
-                        and Node-RED.
+                        Security operations, threat analysis,
+                        vulnerability management, and
+                        incident response.
                     </p>
+
                 </article>
 
                 <article class="card">
-                    <span class="tag">NETWORK SECURITY</span>
-                    <h3>Wi-Fi Captive Portal</h3>
+
+                    <h3>Network Administration</h3>
+
                     <p>
-                        An educational project demonstrating
-                        captive portal behavior and network
-                        security awareness in a controlled
-                        environment.
+                        Network configuration, troubleshooting,
+                        system monitoring, and infrastructure
+                        management.
                     </p>
+
                 </article>
 
                 <article class="card">
-                    <span class="tag">SOFTWARE DEVELOPMENT</span>
-                    <h3>Digital Voice Processor</h3>
+
+                    <h3>Software &amp; Engineering</h3>
+
                     <p>
-                        An interactive voice processing
-                        application featuring audio effects
-                        and voice modification.
+                        Software development, embedded systems,
+                        system integration, and technical
+                        documentation.
                     </p>
+
                 </article>
 
             </div>
+
         </section>
 
-        <section id="education">
-            <p class="accent">04 / EDUCATION</p>
-            <h2>Educational Background</h2>
 
-            <article class="card">
-                <h3>BS Computer Engineering</h3>
-                <p>Systems and Network Administration</p>
-                <p>Your University Name</p>
-                <p>Start Year – Present</p>
-            </article>
-        </section>
+        <!-- CONTACT SECTION -->
 
         <section id="contact">
-            <p class="accent">05 / CONTACT</p>
+
+            <p class="accent">06 / CONTACT</p>
+
             <h2>Let's Connect</h2>
 
             <p>
-                Open to internship opportunities,
-                collaboration, and professional growth.
+                Open to internship opportunities, professional
+                collaboration, technical projects, and
+                opportunities for continuous learning.
             </p>
 
             <div class="buttons">
+
                 <a class="btn"
-                   href="mailto:your-email@example.com">
+                   href="mailto:danieljohnrobles68@gmail.com">
                     Email Me
                 </a>
 
                 <a class="btn secondary"
-                   href="https://github.com/USERNAME">
+                   href="https://github.com/Daniii0324"
+                   target="_blank"
+                   rel="noopener noreferrer">
                     GitHub
                 </a>
+
+                <a class="btn secondary"
+                   href="resume.pdf"
+                   download>
+                    Download Résumé
+                </a>
+
             </div>
+
         </section>
 
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
+
         <p>
-            &copy; <span id="year"></span> Your Name.
-            Built with HTML, CSS, and JavaScript.
+            &copy; <span id="year"></span> Daniel John Robles.
+            All rights reserved.
         </p>
+
+        <p>
+            Designed and developed using HTML, CSS,
+            and JavaScript. Hosted on GitHub Pages.
+        </p>
+
     </footer>
 
 </body>
+
 </html>
